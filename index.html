@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bibliothèque en Ligne - Accueil</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Bibliothèque en Ligne</h1>
+    <p>Recherchez, découvrez et gardez vos livres préférés</p>
+  </header>
+
+  <nav class="main-nav">
+    <a href="index.html">Accueil</a>
+    <a href="gestion.php">Gérer les livres</a>
+    <a href="wishlist.php">Ma liste de lecture</a>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <h2>Bienvenue</h2>
+      <p>Notre bibliothèque en ligne vous permet de rechercher des livres par titre ou par auteur, de consulter leurs détails, et de les ajouter à votre liste de lecture personnelle. Utilisez le formulaire ci-dessous pour commencer votre recherche.</p>
+    </section>
+
+    <form class="search-form" action="results.php" method="GET">
+      <input type="text" name="q" placeholder="Rechercher un titre ou un auteur..." required>
+      <select name="type">
+        <option value="titre">Par titre</option>
+        <option value="auteur">Par auteur</option>
+      </select>
+      <button type="submit">Rechercher</button>
+    </form>
+
+    <p style="margin-top:1.5rem;">
+      <a href="wishlist.php" class="btn">Voir ma liste de lecture</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 Bibliothèque en Ligne | <a href="index.html">Accueil</a> | <a href="gestion.php">Gérer les livres</a> | <a href="wishlist.php">Ma liste de lecture</a>
+  </footer>
+
+</body>
+</html>
